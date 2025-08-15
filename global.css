@@ -1,0 +1,131 @@
+:root {
+  --color-dark-bg: #1f211f;
+  --color-darker-bg: #070907;
+  --color-light-bg: #d9dad9;
+  --color-white-bg: #ffffff;
+  --color-primary-accent: #daa520;
+  --color-text-light: #ffffff;
+  --color-text-dark: #070907;
+  --font-primary: 'Raleway', sans-serif;
+  --font-secondary: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-secondary);
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-light);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+section {
+  padding: 112px 64px;
+  overflow: hidden;
+}
+
+@media (max-width: 991px) {
+  section {
+    padding: 80px 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  section {
+    padding: 60px 20px;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.how-it-works-grid {
+  display: grid !important;
+  grid-template-columns: 2fr 1fr 1fr !important;
+  gap: 20px !important;
+}
+@media (max-width: 768px) {
+  .how-it-works-grid {
+    grid-template-columns: 1fr; /* One column */
+  }
+}
+
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Only box it on large desktop screens */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1650px;
+    margin: 0 auto;
+  }
+}
+@media screen and (max-width: 768px) {
+    /* Hide only the mobile menu icon on mobile */
+    .mobile-nav-toggle {
+        display: none !important;
+    }
+}
+/* Hide the duplicate button on desktop */
+.mobile-contact {
+  display: none;
+}
+
+/* Show the duplicate beside logo on mobile */
+@media (max-width: 768px) {
+  .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mobile-contact {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #ff6600; /* match desktop button color */
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+}
